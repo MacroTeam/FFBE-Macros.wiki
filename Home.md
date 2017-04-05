@@ -1,1 +1,1 @@
-Welcome to the FFBE-Macros wiki!
+== Welcome to the FFBE-Macros wiki landing page! ==
