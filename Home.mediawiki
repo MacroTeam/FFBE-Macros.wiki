@@ -1,1 +1,3 @@
-== Welcome to the FFBE-Macros wiki landing page! ==
+== Welcome to the FFBE-Macros wiki landing page! *WIP* ==
+
+The Wiki is currently under development, but ultimately will provide you with easy access to all currently available scripts for FFBE, the script versions for different emulators/tools, and finally a list of contributors.
