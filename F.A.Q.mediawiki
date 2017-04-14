@@ -21,5 +21,5 @@ Macro's can be used for loads of things - some examples:
 ===What resolution should I use?===
 
 It's important you use the DEFAULT resolutions for Nox and Memu, For the avoidance of doubt, or if you like playing with settings:
-Nox = 1280x720
-Memu = 1280x720
+; Nox : 1280 x 720
+; Memu ; 1280 x 720
